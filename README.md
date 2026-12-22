@@ -1,18 +1,16 @@
-## Hi there 👋
+## Hi, I'm Niklesh 👋
 
-My name is Niklesh; I'm a creator with an interest in Machine Learning and Data.
+I build Python projects with an interest in machine learning and data. Based in San Jose, CA.
 
-<!--
-**nikleshg/nikleshg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Featured project
 
-Here are some ideas to get you started:
+**[Napkin-to-Code](https://github.com/nikleshg/napkin-to-code-app)**: upload a photo of a hand-drawn wireframe and get an HTML page back.
+Built with Gemini, FastAPI and Streamlit.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools I've used here
+
+Python · FastAPI · Streamlit · Gemini API · Tailwind CSS
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/niklesh-giragama-8231551b9)
